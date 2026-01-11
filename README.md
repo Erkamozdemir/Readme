@@ -1,2 +1,2 @@
 # Readme
-I am a freshman student in Bilkent University's Computer Science
+I am a freshman at Bilkent University's Computer Science
